@@ -1,6 +1,6 @@
 {
   "schemaVersion": "proof-graph-v0",
-  "generatedAt": "2026-05-21",
+  "generatedAt": "2026-11-03",
   "canonicalUrl": "https://bortlesboat.github.io/proof/",
   "title": "Bortlesboat Proof Graph",
   "mission": "A public, AI-readable map of Andrew Barnes's strongest proof surfaces across agent payments, AgentOps, Bitcoin/x402, finance automation, advisory positioning, and open-source contributions.",
@@ -39,11 +39,6 @@
           "label": "AgentOps judge index",
           "url": "https://bortlesboat.github.io/x402-insights/hackathon/judge-index.json",
           "type": "json"
-        },
-        {
-          "label": "Satoshi x402 buyer path",
-          "url": "https://bitcoinsapi.com/x402/start",
-          "type": "live-route"
         }
       ],
       "machineLinks": [
@@ -311,8 +306,8 @@
       "name": "OSS Contribution Graph",
       "status": "active-public-record",
       "statusLabel": "Dated public merged-PR evidence",
-      "lastVerified": "2026-10-02",
-      "summary": "240 authored, merged PRs across 160 external public repositories in the October 2, 2025 to October 2, 2026 window; repeat contributions to 36 repositories. Includes OpenAI's Python SDK public response-format helper.",
+      "lastVerified": "2026-11-03",
+      "summary": "318 authored, merged PRs across 226 external public repositories in the November 3, 2025 to November 3, 2026 window; repeat contributions to 44 repositories. Includes a graceful-shutdown fix in Anthropic's Claude Agent SDK for Python.",
       "proofLinks": [
         {
           "label": "GitHub contribution map",
@@ -320,13 +315,8 @@
           "type": "portfolio-doc"
         },
         {
-          "label": "OpenAI Python SDK public helper",
-          "url": "https://github.com/openai/openai-python/pull/2993",
-          "type": "merged-pr"
-        },
-        {
-          "label": "OpenAI privacy-filter PR",
-          "url": "https://github.com/openai/privacy-filter/pull/1",
+          "label": "Anthropic Claude Agent SDK PR",
+          "url": "https://github.com/anthropics/claude-agent-sdk-python/pull/642",
           "type": "merged-pr"
         },
         {
