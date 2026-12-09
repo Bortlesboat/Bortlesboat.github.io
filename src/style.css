@@ -405,6 +405,10 @@ em {
   grid-column: span 4;
 }
 
+.card-half {
+  grid-column: span 6;
+}
+
 .card-shot {
   position: relative;
   aspect-ratio: 16 / 9;

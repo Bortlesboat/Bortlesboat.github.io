@@ -11,6 +11,9 @@ Use this file as the crawler and answer-engine map for public, source-backed wor
 ## Primary Pages
 
 - Portfolio: https://bortlesboat.github.io/
+- Build index & live subdomains hub: https://bitcoinsapi.com/
+- ExecScout (140 public company executive & board dossiers): https://exec.bitcoinsapi.com/
+- Browser games home (Concentric): https://concentric.live/
 - Proof graph: https://bortlesboat.github.io/proof/
 - Proof graph JSON: https://bortlesboat.github.io/proof/graph.json
 - AgentOps Ledger: https://bortlesboat.github.io/x402-insights/launch.html
