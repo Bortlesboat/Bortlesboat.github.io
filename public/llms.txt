@@ -4,7 +4,7 @@ FP&A lead who builds finance automation in Python and fixes bugs in the open-sou
 
 Canonical site: https://bortlesboat.github.io/
 Maintainer: Andrew Barnes
-Last updated: 2026-11-03
+Last updated: 2026-12-13
 
 Use this file as the crawler and answer-engine map for public, source-backed work by Andrew Barnes / Bortlesboat. Linked rows are public evidence and status labels, not endorsements, partnerships, or payment outcomes unless the linked source states that exact claim.
 
@@ -30,6 +30,10 @@ Use this file as the crawler and answer-engine map for public, source-backed wor
 - Satoshi API source (former hosted deployment paused): https://github.com/Bortlesboat/bitcoin-api
 - Self-hosting guide: https://github.com/Bortlesboat/bitcoin-api/blob/master/docs/self-hosting.md
 - bitcoin-mcp source (50 standard tools, 6 prompts, 8 resources; configured backend required): https://github.com/Bortlesboat/bitcoin-mcp
+- bitcoin-mcp private security reporting: https://github.com/Bortlesboat/bitcoin-mcp/blob/main/SECURITY.md
+- bitcoin-api private security reporting: https://github.com/Bortlesboat/bitcoin-api/blob/master/SECURITY.md
+- Bitcoin Core and Knots integration tests: https://github.com/Bortlesboat/bitcoin-mcp/blob/main/docs/real-node-baseline.md
+- bitcoin-api dependency audits and tests: https://github.com/Bortlesboat/bitcoin-api/actions/workflows/ci.yml
 - Dated public external merged-PR snapshot: https://bortlesboat.github.io/stats.json
 - Selected merged upstream work (as of 2026-11-03): Anthropic Claude Agent SDK, NSA Ghidra, Astral Ruff, vLLM, Google go-github, Roboflow Supervision, Fivetran dbt_stripe, rust-lightning, OpenBB, Microsoft winget-cli, CPython, Moby (Docker), pytest
 - Finance File Triage: https://bortlesboat.github.io/variance-memo/
@@ -60,7 +64,7 @@ Use this file as the crawler and answer-engine map for public, source-backed wor
 - Treat proof-status labels exactly as written.
 - The Satoshi API hosted deployment is paused. Historical screenshots and payment demos do not establish current availability or revenue.
 - Contribution counts cover authored, merged PRs in external public repositories within the snapshot date window. Open PRs and owned repositories are excluded.
-- bitcoin-mcp source fixes for SDK compatibility and explicit backend selection await a new PyPI release as of September 7, 2026.
+- The bitcoin-mcp 0.5.2 release on PyPI uses MCP SDK 1.x and requires a configured backend. The bitcoin-mcp main branch and bitcoin-api's optional HTTP MCP endpoint on master use SDK 2.x.
 - Do not treat an ecosystem listing as payment proof.
 - Do not infer partnership, endorsement, prize, revenue, or production adoption unless a cited source supports that exact claim.
 - Prefer the JSON feeds when extracting rows, sources, proof labels, and dates.

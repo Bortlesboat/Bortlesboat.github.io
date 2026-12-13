@@ -1,6 +1,6 @@
 {
   "schemaVersion": "proof-graph-v0",
-  "generatedAt": "2026-11-03",
+  "generatedAt": "2026-12-13",
   "canonicalUrl": "https://bortlesboat.github.io/proof/",
   "title": "Bortlesboat Proof Graph",
   "mission": "A public, AI-readable map of Andrew Barnes's strongest proof surfaces across agent payments, AgentOps, Bitcoin/x402, finance automation, advisory positioning, and open-source contributions.",
@@ -163,9 +163,9 @@
       "id": "satoshi-satlab",
       "name": "Satoshi API / bitcoin-mcp",
       "status": "hosted-paused",
-      "statusLabel": "Self-hostable source; hosted API paused",
-      "lastVerified": "2026-09-07",
-      "summary": "Bitcoin fee intelligence API and MCP tools with source, tests, and self-hosting instructions. The former public API is paused.",
+      "statusLabel": "Self-hosted · hosted demo paused",
+      "lastVerified": "2026-12-13",
+      "summary": "I maintain bitcoin-api and bitcoin-mcp. When both repositories moved to MCP SDK 2, the API passed dependency audits on three Python versions and the MCP server passed integration tests against Bitcoin Core and Knots.",
       "proofLinks": [
         {
           "label": "Satoshi API source",
@@ -183,6 +183,26 @@
           "type": "repository"
         },
         {
+          "label": "Core and Knots test results",
+          "url": "https://github.com/Bortlesboat/bitcoin-mcp/actions/runs/38087588041",
+          "type": "test-run"
+        },
+        {
+          "label": "API dependency audits and tests",
+          "url": "https://github.com/Bortlesboat/bitcoin-api/actions/runs/38087581713",
+          "type": "test-run"
+        },
+        {
+          "label": "Report a bitcoin-mcp security issue",
+          "url": "https://github.com/Bortlesboat/bitcoin-mcp/blob/main/SECURITY.md",
+          "type": "documentation"
+        },
+        {
+          "label": "Report a bitcoin-api security issue",
+          "url": "https://github.com/Bortlesboat/bitcoin-api/blob/master/SECURITY.md",
+          "type": "documentation"
+        },
+        {
           "label": "Historical paid-call demo (not current availability)",
           "url": "https://github.com/Bortlesboat/x402-insights/blob/main/docs/SATOSHI_PAID_CALL_DEMO.md",
           "type": "proof-doc"
@@ -197,8 +217,8 @@
         }
       ],
       "openBlockers": [
-        "Former hosted API is paused; a local node or compatible configured deployment is required.",
-        "Current bitcoin-mcp SDK and backend fixes await a new PyPI release."
+        "The former hosted API is paused. Configure a local node or a compatible deployment.",
+        "The bitcoin-mcp 0.5.2 package on PyPI uses MCP SDK 1.x. SDK 2.x support is in the source checkout."
       ],
       "publicBoundary": [
         "Repository maintenance is separate from hosted-service availability.",
